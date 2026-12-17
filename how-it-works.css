@@ -1,3 +1,15 @@
+@font-face{
+    font-family: "Manrope";
+    src: url("manrope2.woff2") format("woff2");
+}
+
+@font-face{
+    font-family: "Inter";
+    src: url("inter.woff2") format("woff2");
+}
+
+
+
 .how-main{
     --how-ink: #242236;
     --how-muted: #716f82;
@@ -84,14 +96,14 @@
 .how-eyebrow{
     color: var(--how-accent);
     font-size: 11px;
-    font-weight: 800;
+    font-weight: 600;
     letter-spacing: 0.12em;
     text-transform: uppercase;
 }
 
 .how-intro h1{
     margin-top: 13px;
-    font: 800 clamp(38px, 5vw, 58px)/1.08 Manrope, sans-serif;
+    font: 800 clamp(38px, 5vw, 58px)/1.08 Manrope;
     letter-spacing: -2.6px;
 }
 
@@ -214,7 +226,7 @@
 .how-end h2{
     margin-top: 7px;
     color: var(--how-ink);
-    font: 800 20px Manrope, sans-serif;
+    font:  Manrope;
 }
 
 .how-cta{
@@ -339,4 +351,20 @@
     .how-theme-toggle i{
         transition: none;
     }
+}
+.content button{
+    font-family: inter;
+    color:white;
+}
+.how-header .how-back{
+    font-weight: 600;
+    font-family: inter;
+    font-size: 15px;
+}
+.how-eyebrow{
+    font-family: manrope;
+    font-weight: 600;
+}
+.signIn button{
+    font-family: inter;
 }

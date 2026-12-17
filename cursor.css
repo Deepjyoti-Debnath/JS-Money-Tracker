@@ -18,6 +18,12 @@
     }
 }
 
+@media (max-width: 900px){
+    .cursor{
+        display: none;
+    }
+}
+
 @media (prefers-reduced-motion: reduce){
     .cursor{
         transition: none;

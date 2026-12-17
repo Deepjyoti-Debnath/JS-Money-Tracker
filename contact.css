@@ -1,3 +1,16 @@
+
+@font-face{
+    font-family: "Manrope";
+    src: url("manrope2.woff2") format("woff2");
+}
+
+@font-face{
+    font-family: "Inter";
+    src: url("inter.woff2") format("woff2");
+
+}
+
+
 .contact-main{
     --contact-ink: #242236;
     --contact-muted: #747185;

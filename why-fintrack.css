@@ -1,3 +1,14 @@
+
+@font-face{
+    font-family: "Manrope";
+    src: url("manrope2.woff2") format("woff2");
+}
+
+@font-face{
+    font-family: "Inter";
+    src: url("inter.woff2") format("woff2");
+}
+
 /* .why-sidebar{
     position: fixed;
     inset: 0 auto 0 0;
@@ -600,4 +611,11 @@
     .benefit-grid{
         grid-template-columns: 1fr;
     }
+}
+
+.content button{
+    font-family: inter;
+}
+.signIn button{
+    font-family: inter;
 }

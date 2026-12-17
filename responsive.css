@@ -4,6 +4,22 @@
     box-sizing: border-box;
 }
 
+@font-face{
+    font-family: "Manrope";
+    src: url("manrope2.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 200 800;
+    font-display: swap;
+}
+
+@font-face{
+    font-family: "Inter";
+    src: url("inter.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+}
+
 html{
     overflow-x: clip;
 }
