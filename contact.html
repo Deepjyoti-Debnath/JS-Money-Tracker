@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="fintrack.png" type="image/png">
+    <title>Contact Us | Fintrack</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="cursor.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="navigation.css">
+</head>
+<body>
+    <button class="menu-toggle" type="button" aria-controls="site-menu" aria-expanded="false" aria-label="Open menu">
+        <i class="ri-eye-fill menu-open-icon" aria-hidden="true"></i>
+        <i class="ri-eye-close-fill menu-close-icon" aria-hidden="true"></i>
+    </button>
+    <button class="nav-backdrop" type="button" aria-label="Close menu" aria-hidden="true" tabindex="-1"></button>
+    <div class="cursor" aria-hidden="true"></div>
+    <div class="slide" id="site-menu" aria-hidden="true">
+        <div class="logo"></div>
+        <nav class="content" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html"><button type="button"><i class="ri-home-smile-fill"></i> Home</button></a></li>
+                <li><a href="why-fintrack.html"><button type="button"><i class="ri-question-answer-fill"></i> Why Fintrack</button></a></li>
+                <li><a href="features.html"><button type="button"><i class="ri-function-line"></i> Features</button></a></li>
+                <li><a href="how-it-works.html"><button type="button"><i class="ri-slideshow-line"></i> How It Works</button></a></li>
+                <li><a href="faq.html"><button type="button"><i class="ri-speak-fill"></i> FAQs</button></a></li>
+                <li class="active"><a href="contact.html" aria-current="page"><button type="button"><i class="ri-mail-fill"></i> Contact Us</button></a></li>
+            </ul>
+        </nav>
+        <div class="signIn">
+            <a href="sign-in.html"><button type="button">Sign in <i class="ri-arrow-right-long-line"></i></button></a>
+        </div>
+    </div>
+
+    <main class="contact-main">
+        <div class="ambient-droplets" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span>
+        </div>
+        <header class="contact-header">
+            <a class="contact-back" href="index.html"><i class="ri-arrow-left-wide-line"></i> Dashboard</a>
+            <button class="contact-theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+                <i class="ri-sun-fill contact-sun" aria-hidden="true"></i>
+                <i class="ri-moon-fill contact-moon" aria-hidden="true"></i>
+            </button>
+        </header>
+
+        <section class="contact-hero">
+
+            <h1>Let’s talk about <em>your experience.</em></h1>
+            <p>Have a question, spotted an issue? or want to share feedback? Send a note and we’ll be glad to hear from you.</p>
+        </section>
+
+        <section class="contact-layout" aria-label="Contact information and message form">
+            <div class="contact-details">
+                <article class="contact-card">
+                    <span class="contact-card-icon"><i class="ri-mail-send-line" aria-hidden="true"></i></span>
+                    <p class="contact-card-label">Email</p>
+                    <h2>Send us a message</h2>
+                    <a href="mailto:debnathdeepjyoti08@gmail.com">debnathdeepjyoti08@gmail.com</a>
+                </article>
+                <article class="contact-card contact-help">
+                    <span class="contact-card-icon"><i class="ri-question-answer-line" aria-hidden="true"></i></span>
+                    <p class="contact-card-label">Looking for a quick answer?</p>
+                    <h2>Browse the FAQs</h2>
+                    <p>Find details about transaction entry, summaries, filters, and where your data is saved.</p>
+                    <a class="contact-text-link" href="faq.html">Visit the help page <i class="ri-arrow-right-line"></i></a>
+                </article>
+                <p class="contact-note"><i class="ri-information-line" aria-hidden="true"></i> This site opens your default email app to prepare a message. You can review it before sending.</p>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+                <div class="contact-form-heading">
+                    <p>Write to us</p>
+                    <h2>How can we help?</h2>
+                </div>
+                <div class="contact-fields">
+                    <div class="contact-field">
+                        <label for="contactName">Your name</label>
+                        <input id="contactName" name="name" type="text" autocomplete="name" placeholder="e.g. Alex Morgan" required>
+                    </div>
+                    <div class="contact-field">
+                        <label for="contactEmail">Email address</label>
+                        <input id="contactEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+                    </div>
+                    <div class="contact-field contact-field-full">
+                        <label for="contactTopic">What is this about?</label>
+                        <select id="contactTopic" name="topic" required>
+                            <option value="" selected disabled>Choose a topic</option>
+                            <option value="General question">General question</option>
+                            <option value="Feedback">Feedback</option>
+                            <option value="Report an issue">Report an issue</option>
+                        </select>
+                    </div>
+                    <div class="contact-field contact-field-full">
+                        <label for="contactMessage">Your message</label>
+                        <textarea id="contactMessage" name="message" rows="5" placeholder="Tell us a little more..." required></textarea>
+                    </div>
+                </div>
+                <button class="contact-submit" type="submit">Prepare email <i class="ri-arrow-right-line"></i></button>
+                <p class="contact-status" id="contactStatus" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+
+        <section class="contact-footer">
+            <p>Thanks for helping us make Fintrack better.</p>
+            <a href="index.html">Return to dashboard <i class="ri-arrow-right-line"></i></a>
+        </section>
+    </main>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.9.1/remixicon.css" integrity="sha512-FdAV4hphiNQnSV3CopyZQ5GY8ZNiwmI0pGo8meKtmmKjtiro8TNuRB6tqanbQo+tMGRcYxYJkBT5lQTe/3oTlQ==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <script src="cursor.js"></script>
+    <script src="navigation.js"></script>
+    <script>
+        const page = document.querySelector(".contact-main");
+        const themeToggle = document.querySelector(".contact-theme-toggle");
+        const savedTheme = localStorage.getItem("fintrackTheme");
+        const isDark = savedTheme === "dark";
+
+        page.classList.toggle("dark-theme", isDark);
+        themeToggle.setAttribute("aria-pressed", String(isDark));
+        themeToggle.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
+
+        themeToggle.addEventListener("click", function () {
+            const darkModeEnabled = page.classList.toggle("dark-theme");
+            themeToggle.setAttribute("aria-pressed", String(darkModeEnabled));
+            themeToggle.setAttribute("aria-label", darkModeEnabled ? "Switch to light mode" : "Switch to dark mode");
+            localStorage.setItem("fintrackTheme", darkModeEnabled ? "dark" : "light");
+        });
+
+        document.querySelector("#contactForm").addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            const formData = new FormData(event.currentTarget);
+            const subject = `[Fintrack] ${formData.get("topic")}`;
+            const body = [
+                `Name: ${formData.get("name")}`,
+                `Email: ${formData.get("email")}`,
+                "",
+                formData.get("message")
+            ].join("\n");
+            const mailto = `mailto:debnathdeepjyoti08@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+            document.querySelector("#contactStatus").textContent = "Your email app should open with a draft. Review it and press Send to contact us.";
+            window.location.href = mailto;
+        });
+    </script>
+</body>
+</html>

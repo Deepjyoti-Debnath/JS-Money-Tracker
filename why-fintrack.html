@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Why Fintrack</title>
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="why-fintrack.css">
+    <link rel="stylesheet" href="cursor.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="navigation.css">
+
+    <!-- Website Icon -->
+    <link rel="icon" href="fintrack.png" type="image/png">
+
+    <!-- Remix Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.9.1/remixicon.css">
+</head>
+
+<body>
+
+    <button class="menu-toggle" type="button" aria-controls="site-menu" aria-expanded="false" aria-label="Open menu">
+        <i class="ri-eye-fill menu-open-icon" aria-hidden="true"></i>
+        <i class="ri-eye-close-fill menu-close-icon" aria-hidden="true"></i>
+    </button>
+    <button class="nav-backdrop" type="button" aria-label="Close menu" aria-hidden="true" tabindex="-1"></button>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+
+    <!-- Navigation Bar -->
+    <div class="slide" id="site-menu" aria-hidden="true">
+
+        <div class="logo"></div>
+
+        <div class="content">
+            <ul>
+                <li>
+                    <a href="index.html">
+                        <button id="b1"><i class="ri-home-smile-fill"></i> Home</button>
+                    </a>
+                </li>
+
+                <li class="active">
+                    <a href="why-fintrack.html">
+                        <button id="b2"><i class="ri-question-answer-fill"></i> Why Fintrack</button>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="features.html">
+                        <button id="b3"><i class="ri-function-line"></i> Features</button>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="how-it-works.html">
+                        <button id="b4"><i class="ri-slideshow-line"></i> How It Works</button>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="faq.html">
+                        <button id="b5"><i class="ri-speak-fill"></i> FAQs</button>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contact.html">
+                        <button id="b6"><i class="ri-mail-fill"></i> Contact Us</button>
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Sign In Button -->
+        <div class="signIn">
+            <a href="sign-in.html">
+                <button>Sign in <i class="ri-arrow-right-long-line"></i></button>
+            </a>
+        </div>
+
+    </div>
+
+
+    <!-- Main Content -->
+    <main class="why-main">
+
+        <!-- Background Decorations -->
+        <div class="ambient-droplets" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span>
+        </div>
+
+
+        <!-- Header -->
+        <header class="why-header">
+
+            <a href="index.html" class="back-link">
+                <i class="ri-arrow-left-wide-line"></i>
+                Back to dashboard
+            </a>
+
+            <!-- Theme Button -->
+            <button class="why-theme-toggle" type="button">
+                <i class="ri-sun-fill why-sun"></i>
+                <i class="ri-moon-fill why-moon"></i>
+            </button>
+
+        </header>
+
+
+        <!-- Hero Section -->
+        <section class="why-hero">
+
+            <div class="why-eyebrow">
+                Built for clearer money decisions
+            </div>
+
+            <h1>
+                Make every rupee feel <em>intentional.</em>
+            </h1>
+
+            <p>
+                Fintrack turns daily spending into a simple and
+                calm financial picture so you always know
+                where you are and what to do next.
+            </p>
+
+            <div class="why-actions">
+
+                <a href="index.html" class="why-primary">
+                    Start tracking
+                    <i class="ri-arrow-right-long-line"></i>
+                </a>
+
+                <a href="#benefits" class="why-secondary">
+                    Explore benefits
+                </a>
+
+            </div>
+
+
+            <!-- User Avatars -->
+            <div class="why-avatars">
+
+                <span>AS</span>
+                <span>RK</span>
+                <span>MJ</span>
+
+                <p>
+                    <strong>Simple by design</strong>
+                    <br>
+                    For everyday money habits
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Benefits Section -->
+        <section class="why-benefits" id="benefits">
+
+            <div class="benefit-heading">
+
+                <p>Why people choose Fintrack</p>
+
+                <h2>
+                    Less financial noise.
+                    <br>
+                    <span>More control.</span>
+                </h2>
+
+            </div>
+
+
+            <!-- Three Benefits -->
+            <div class="benefit-grid">
+
+                <article>
+
+                    <div class="benefit-icon purple">
+                        <i class="ri-eye-line"></i>
+                    </div>
+
+                    <h3>See clearly</h3>
+
+                    <p>
+                        Income, expenses, and balance stay
+                        visible in one calm workspace.
+                    </p>
+
+                </article>
+
+
+                <article>
+
+                    <div class="benefit-icon green">
+                        <i class="ri-time-line"></i>
+                    </div>
+
+                    <h3>Save time</h3>
+
+                    <p>
+                        Add a transaction in seconds and
+                        stop losing track of small purchases.
+                    </p>
+
+                </article>
+
+
+                <article>
+
+                    <div class="benefit-icon coral">
+                        <i class="ri-pie-chart-line"></i>
+                    </div>
+
+                    <h3>Spend smarter</h3>
+
+                    <p>
+                        Understand your spending patterns
+                        and make confident choices.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Custom Cursor JavaScript -->
+    <script src="cursor.js"></script>
+    <script src="navigation.js"></script>
+
+
+    <!-- Dark and Light Theme JavaScript -->
+    <script>
+
+        const page = document.querySelector(".why-main");
+        const button = document.querySelector(".why-theme-toggle");
+
+        // Get the previously saved theme
+        const savedTheme = localStorage.getItem("fintrackTheme");
+
+        // Apply dark theme if it was saved earlier
+        if (savedTheme === "dark") {
+            page.classList.add("dark-theme");
+        }
+
+        // Change theme when button is clicked
+        button.addEventListener("click", function() {
+
+            page.classList.toggle("dark-theme");
+
+            // Check current theme
+            const isDark = page.classList.contains("dark-theme");
+
+            // Save theme in local storage
+            if (isDark) {
+                localStorage.setItem("fintrackTheme", "dark");
+            } else {
+                localStorage.setItem("fintrackTheme", "light");
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>

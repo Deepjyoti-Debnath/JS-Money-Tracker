@@ -1,0 +1,53 @@
+.signup-card{
+    width: min(100%, 460px);
+}
+
+.signup-card .signin-heading{
+    margin-top: 23px;
+}
+
+.signup-card .signin-form{
+    margin-top: 18px;
+}
+
+.signup-card .signin-form > input{
+    margin-bottom: 5px;
+}
+
+.signup-back-to-signin:focus-visible{
+    outline: 3px solid rgba(112, 87, 232, 0.25);
+    outline-offset: 3px;
+}
+
+.signup-back-to-signin{
+    margin-top: 16px;
+    color: #7057e8;
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.signup-back-to-signin:hover{
+    color: #563fc3;
+}
+
+@media (max-width: 520px){
+    .signup-card .signin-heading{
+        margin-top: 19px;
+    }
+
+    .signup-card .signin-form{
+        margin-top: 15px;
+    }
+}
+
+#nameError, #emailError, #passwordError{
+    min-height: 14px;
+    margin: -5px 0 3px;
+    color: rgba(252, 4, 4, 0.79);
+    display: block;
+    font-size: 11px;
+}
+

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="fintrack.png" type="image/png">
+    <title>How It Works | Fintrack</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="how-it-works.css">
+    <link rel="stylesheet" href="cursor.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="navigation.css">
+</head>
+<body>
+    <button class="menu-toggle" type="button" aria-controls="site-menu" aria-expanded="false" aria-label="Open menu">
+        <i class="ri-eye-fill menu-open-icon" aria-hidden="true"></i>
+        <i class="ri-eye-close-fill menu-close-icon" aria-hidden="true"></i>
+    </button>
+    <button class="nav-backdrop" type="button" aria-label="Close menu" aria-hidden="true" tabindex="-1"></button>
+    <div class="cursor" aria-hidden="true"></div>
+    <div class="slide" id="site-menu" aria-hidden="true">
+        <div class="logo"></div>
+        <nav class="content" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html"><button type="button"><i class="ri-home-smile-fill"></i> Home</button></a></li>
+                <li><a href="why-fintrack.html"><button type="button"><i class="ri-question-answer-fill"></i> Why Fintrack</button></a></li>
+                <li><a href="features.html"><button type="button"><i class="ri-function-line"></i> Features</button></a></li>
+                <li class="active"><a href="how-it-works.html" aria-current="page"><button type="button"><i class="ri-slideshow-line"></i> How It Works</button></a></li>
+                <li><a href="faq.html"><button type="button"><i class="ri-speak-fill"></i> FAQs</button></a></li>
+                <li><a href="contact.html"><button type="button"><i class="ri-mail-fill"></i> Contact Us</button></a></li>
+            </ul>
+        </nav>
+        <div class="signIn">
+            <a href="sign-in.html"><button type="button">Sign in <i class="ri-arrow-right-long-line"></i></button></a>
+        </div>
+    </div>
+
+    <main class="how-main">
+        <div class="ambient-droplets" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span>
+        </div>
+        <header class="how-header">
+            <a class="how-back" href="index.html"><i class="ri-arrow-left-wide-line"></i> Dashboard</a>
+            <button class="how-theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+                <i class="ri-sun-fill how-sun" aria-hidden="true"></i>
+                <i class="ri-moon-fill how-moon" aria-hidden="true"></i>
+            </button>
+        </header>
+
+        <section class="how-intro">
+            <p class="how-eyebrow">Easy</p>
+            <h1>How Fintrack works</h1>
+            <p>Capture transactions as they happen, then use your running totals and transaction list to understand your money.</p>
+        </section>
+
+        <section class="how-steps" aria-label="Steps for using Fintrack">
+            <article class="how-step">
+                <div class="how-step-marker"><span>01</span><i class="ri-edit-2-line" aria-hidden="true"></i></div>
+                <div class="how-step-copy">
+                    <p class="how-step-label">Add an entry</p>
+                    <h2>Record the transaction</h2>
+                    <p>On the dashboard, enter a description and a positive amount. Choose whether it is income or an expense, select a category, and provide the date.</p>
+                    <div class="how-detail"><i class="ri-information-line" aria-hidden="true"></i> All fields are required; amounts must be greater than zero.</div>
+                </div>
+            </article>
+
+            <article class="how-step">
+                <div class="how-step-marker"><span>02</span><i class="ri-calculator-line" aria-hidden="true"></i></div>
+                <div class="how-step-copy">
+                    <p class="how-step-label">See your totals</p>
+                    <h2>Understand your current picture</h2>
+                    <p>After a valid entry is added, Fintrack updates total income and total expenses. Your balance is calculated as income minus expenses.</p>
+                    <div class="how-detail"><i class="ri-refresh-line" aria-hidden="true"></i> Totals recalculate when transactions are added or deleted.</div>
+                </div>
+            </article>
+
+            <article class="how-step">
+                <div class="how-step-marker"><span>03</span><i class="ri-list-check-2" aria-hidden="true"></i></div>
+                <div class="how-step-copy">
+                    <p class="how-step-label">Review and refine</p>
+                    <h2>Find the entries you need</h2>
+                    <p>Review your transactions in the history list. Use the filter to show all entries, income only, or expenses only. Remove an entry with its delete button.</p>
+                    <div class="how-detail"><i class="ri-filter-3-line" aria-hidden="true"></i> The filter changes the list; summary totals continue to reflect all transactions.</div>
+                </div>
+            </article>
+
+            <article class="how-step">
+                <div class="how-step-marker"><span>04</span><i class="ri-save-3-line" aria-hidden="true"></i></div>
+                <div class="how-step-copy">
+                    <p class="how-step-label">Return when ready</p>
+                    <h2>Your entries stay on this browser</h2>
+                    <p>Fintrack saves your transactions in this browser’s local storage, so they remain available after you revisit the dashboard on the same browser and device.</p>
+                    <div class="how-detail how-caution"><i class="ri-lock-line" aria-hidden="true"></i> Local browser data is not synced between devices or browsers.</div>
+                </div>
+            </article>
+        </section>
+
+        <section class="how-end">
+            <div>
+                <p class="how-eyebrow">Ready to begin?</p>
+                <h2>Start with your next transaction.</h2>
+            </div>
+            <a class="how-cta" href="index.html">Go to dashboard <i class="ri-arrow-right-line"></i></a>
+        </section>
+    </main>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.9.1/remixicon.css" integrity="sha512-FdAV4hphiNQnSV3CopyZQ5GY8ZNiwmI0pGo8meKtmmKjtiro8TNuRB6tqanbQo+tMGRcYxYJkBT5lQTe/3oTlQ==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <script src="cursor.js"></script>
+    <script src="navigation.js"></script>
+    <script>
+        const page = document.querySelector(".how-main");
+        const themeToggle = document.querySelector(".how-theme-toggle");
+        const savedTheme = localStorage.getItem("fintrackTheme");
+        const isDark = savedTheme === "dark";
+
+        page.classList.toggle("dark-theme", isDark);
+        themeToggle.setAttribute("aria-pressed", String(isDark));
+        themeToggle.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
+
+        themeToggle.addEventListener("click", function () {
+            const darkModeEnabled = page.classList.toggle("dark-theme");
+            themeToggle.setAttribute("aria-pressed", String(darkModeEnabled));
+            themeToggle.setAttribute("aria-label", darkModeEnabled ? "Switch to light mode" : "Switch to dark mode");
+            localStorage.setItem("fintrackTheme", darkModeEnabled ? "dark" : "light");
+        });
+    </script>
+</body>
+</html>

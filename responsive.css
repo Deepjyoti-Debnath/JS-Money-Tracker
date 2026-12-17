@@ -1,0 +1,764 @@
+*,
+*::before,
+*::after{
+    box-sizing: border-box;
+}
+
+html{
+    overflow-x: clip;
+}
+
+body{
+    min-width: 0;
+}
+
+img,
+svg,
+video,
+canvas{
+    max-width: 100%;
+}
+
+#main{
+    --sidebar-width: 16rem;
+}
+
+#main > header{
+    align-items: flex-start;
+}
+
+#main > header .mode-toggle{
+    margin-top: 18px;
+}
+
+@media (max-width: 900px){
+    #main,
+    .why-main,
+    .features-main,
+    .how-main,
+    .faq-main,
+    .contact-main{
+        width: 100%;
+        min-width: 0;
+        margin-left: 0;
+    }
+
+    .slide{
+        position: relative;
+        top: auto;
+        left: auto;
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        padding: 8px 12px;
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 8px;
+    }
+
+    .slide .logo{
+        width: 42px;
+        height: 42px;
+        margin: 0;
+    }
+
+    .slide .content{
+        width: auto;
+        min-width: 0;
+        height: auto;
+        flex: 1;
+        margin: 0;
+        justify-content: flex-start;
+    }
+
+    .slide .content ul{
+        width: 100%;
+        flex-direction: row;
+        gap: 4px;
+        overflow-x: auto;
+        overscroll-behavior-x: contain;
+        scrollbar-width: none;
+    }
+
+    .slide .content ul::-webkit-scrollbar{
+        display: none;
+    }
+
+    .slide .content li,
+    .slide .content a{
+        width: auto;
+        flex: 0 0 auto;
+    }
+
+    .slide .content button{
+        width: auto;
+        min-height: 40px;
+        height: auto;
+        padding: 6px 8px;
+        border-radius: 12px;
+        gap: 5px;
+        font-size: 12px;
+        white-space: nowrap;
+    }
+
+    .slide .content button i{
+        width: 28px;
+        height: 28px;
+        border-radius: 8px;
+        font-size: 16px;
+    }
+
+    .slide .signIn{
+        position: static;
+        bottom: auto;
+        width: auto;
+        flex: 0 0 auto;
+    }
+
+    .slide .signIn button{
+        width: auto;
+        min-height: 40px;
+        height: auto;
+        padding: 6px 9px;
+        gap: 6px;
+        font-size: 12px;
+        white-space: nowrap;
+    }
+
+    .slide .signIn button i{
+        width: 27px;
+        height: 27px;
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 600px){
+    #main > header .mode-toggle{
+        margin-top: 11px;
+    }
+
+    #main > header{
+        gap: 6px;
+    }
+
+    .header{
+        margin: 8px 0;
+    }
+
+    .header h1{
+        font-size: 25px;
+    }
+
+    .header p{
+        font-size: 11px;
+    }
+
+    .mid-section{
+        padding: 6px 0;
+        margin: 6px 0;
+        gap: 8px;
+    }
+
+    .mid-section > div{
+        min-height: 84px;
+        padding: 12px;
+        grid-template-columns: 38px minmax(0, 1fr);
+        column-gap: 10px;
+        border-radius: 14px;
+    }
+
+    .mid-section p{
+        font-size: 13px;
+    }
+
+    .mid-section .summary-icon{
+        width: 38px;
+        height: 38px;
+        border-radius: 12px;
+        font-size: 23px;
+    }
+
+    .mid-section h2{
+        font-size: 21px;
+    }
+
+    .last-section{
+        padding: 8px 0;
+        margin: 8px 0;
+        gap: 10px;
+    }
+
+    .panel,
+    .panel2{
+        padding: 14px 12px;
+    }
+
+    .panel h2,
+    .panel2 h2{
+        font-size: 17px;
+    }
+
+    .panel2{
+        min-height: 0;
+    }
+
+    .panel2 .transaction-list{
+        height: auto;
+        max-height: 56px;
+        min-height: 0;
+        margin-top: 8px;
+        overflow-y: hidden;
+    }
+
+    .panel2.has-transactions .transaction-list{
+        max-height: min(50vh, 320px);
+        overflow-y: auto;
+    }
+
+    .slide{
+        padding: 6px 8px;
+        gap: 5px;
+    }
+
+    .slide .logo{
+        width: 36px;
+        height: 36px;
+    }
+
+    .slide .content ul{
+        gap: 2px;
+    }
+
+    .slide .content button{
+        min-height: 36px;
+        padding: 5px 6px;
+        gap: 4px;
+        border-radius: 10px;
+        font-size: 10px;
+    }
+
+    .slide .content button i{
+        width: 24px;
+        height: 24px;
+        font-size: 14px;
+    }
+
+    .slide .signIn button{
+        min-height: 36px;
+        padding: 5px 7px;
+        gap: 4px;
+        font-size: 10px;
+    }
+
+    .slide .signIn button i{
+        width: 24px;
+        height: 24px;
+        font-size: 14px;
+    }
+
+    #main > header,
+    .why-header,
+    .features-header,
+    .how-header,
+    .faq-header,
+    .contact-header{
+        min-width: 0;
+        gap: 8px;
+    }
+
+    .why-main,
+    .features-main,
+    .how-main,
+    .faq-main,
+    .contact-main{
+        padding-right: 14px;
+        padding-left: 14px;
+    }
+
+    .why-header,
+    .features-header,
+    .how-header,
+    .faq-header,
+    .contact-header{
+        height: 60px;
+    }
+
+    .why-hero,
+    .features-hero,
+    .how-intro,
+    .faq-hero,
+    .contact-hero{
+        min-height: 0;
+        margin-top: 0;
+        padding-top: 20px;
+        padding-bottom: 22px;
+    }
+
+    .why-hero h1,
+    .features-copy h1,
+    .how-intro h1,
+    .faq-hero h1,
+    .contact-hero h1{
+        font-size: clamp(28px, 7.5vw, 40px);
+        line-height: 1.08;
+        letter-spacing: -1.2px;
+    }
+
+    .why-hero > p,
+    .features-intro,
+    .how-intro > p:last-child,
+    .faq-hero > p:not(.faq-eyebrow),
+    .contact-hero > p:last-child{
+        font-size: 12px;
+        line-height: 1.6;
+    }
+
+    .why-hero > p,
+    .features-intro,
+    .how-intro > p:last-child,
+    .faq-hero > p:not(.faq-eyebrow),
+    .contact-hero > p:last-child{
+        margin-top: 10px;
+    }
+
+    .why-actions,
+    .features-hero,
+    .how-step,
+    .how-end,
+    .faq-footer,
+    .contact-layout,
+    .contact-details{
+        gap: 9px;
+    }
+
+    .why-actions{
+        margin-top: 17px;
+        flex-wrap: wrap;
+    }
+
+    .why-actions a{
+        min-width: 0;
+        height: 44px;
+        padding: 0 12px;
+        font-size: 12px;
+    }
+
+    .why-avatars{
+        margin-top: 18px;
+    }
+
+    .why-benefits{
+        gap: 12px;
+        padding: 28px 0 38px;
+    }
+
+    .benefit-heading h2{
+        margin-top: 8px;
+        font-size: 28px;
+    }
+
+    .benefit-grid{
+        gap: 8px;
+    }
+
+    .benefit-grid article{
+        min-height: 0;
+        padding: 15px;
+    }
+
+    .features-hero{
+        padding-top: 16px;
+        padding-bottom: 24px;
+    }
+
+    .features-copy h1{
+        letter-spacing: -1.4px;
+    }
+
+    .features-cta{
+        min-height: 44px;
+        margin-top: 18px;
+        padding: 0 14px;
+        font-size: 12px;
+    }
+
+    .features-note{
+        margin-top: 11px;
+    }
+
+    .features-visual{
+        min-height: 300px;
+    }
+
+    .features-list{
+        padding: 26px 0 38px;
+    }
+
+    .features-section-heading{
+        margin-bottom: 18px;
+    }
+
+    .features-section-heading h2{
+        font-size: clamp(22px, 6vw, 30px);
+        letter-spacing: -1px;
+    }
+
+    .features-section-heading > p:last-child{
+        margin-top: 8px;
+        font-size: 12px;
+    }
+
+    .feature-grid{
+        gap: 8px;
+    }
+
+    .feature-card{
+        min-height: 0;
+        padding: 16px;
+    }
+
+    .feature-card h3{
+        margin-top: 13px;
+        font-size: 14px;
+    }
+
+    .how-intro{
+        margin-bottom: 20px;
+        padding-top: 18px;
+        padding-bottom: 18px;
+    }
+
+    .how-step{
+        grid-template-columns: 38px minmax(0, 1fr);
+        gap: 9px;
+        padding-bottom: 22px;
+    }
+
+    .how-step + .how-step{
+        padding-top: 18px;
+    }
+
+    .how-step-marker span{
+        width: 34px;
+        height: 34px;
+    }
+
+    .how-step-copy h2{
+        font-size: 17px;
+    }
+
+    .how-step-copy > p:not(.how-step-label),
+    .how-detail{
+        font-size: 11px;
+        line-height: 1.6;
+    }
+
+    .how-detail{
+        margin-top: 9px;
+        padding: 8px 9px;
+        gap: 6px;
+    }
+
+    .how-end{
+        margin-top: 4px;
+        padding: 16px;
+    }
+
+    .how-end h2,
+    .faq-footer h2{
+        font-size: 17px;
+    }
+
+    .faq-hero{
+        padding: 22px 0;
+        text-align: left;
+    }
+
+    .faq-hero h1{
+        letter-spacing: -1px;
+    }
+
+    .faq-jump{
+        margin-top: 13px;
+        font-size: 11px;
+    }
+
+    .faq-group-label{
+        margin: 10px 0 8px;
+    }
+
+    .faq-group-secondary{
+        margin-top: 18px;
+    }
+
+    .faq-item{
+        margin-bottom: 7px;
+        border-radius: 11px;
+    }
+
+    .faq-item summary{
+        min-height: 48px;
+        padding: 10px 11px;
+        gap: 8px;
+        font-size: 12px;
+    }
+
+    .faq-item > p{
+        margin: 0 38px 12px 11px;
+        font-size: 11px;
+        line-height: 1.6;
+    }
+
+    .faq-footer{
+        margin-top: 16px;
+        padding: 16px;
+    }
+
+    .faq-cta,
+    .how-cta{
+        min-height: 40px;
+        padding: 0 12px;
+        font-size: 11px;
+    }
+
+    .contact-hero{
+        padding: 16px 0 18px;
+    }
+
+    .contact-layout{
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .contact-details{
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .contact-note{
+        grid-column: auto;
+    }
+
+    .contact-card,
+    .contact-form{
+        padding: 15px;
+        border-radius: 14px;
+    }
+
+    .contact-card-label{
+        margin-top: 11px;
+    }
+
+    .contact-fields{
+        margin-top: 14px;
+        gap: 9px;
+    }
+
+    .contact-field input,
+    .contact-field select,
+    .contact-field textarea,
+    .signin-form > input{
+        font-size: 16px;
+    }
+
+    .contact-field textarea{
+        min-height: 96px;
+    }
+
+    .contact-submit{
+        min-height: 42px;
+        margin-top: 12px;
+        font-size: 11px;
+    }
+
+    .contact-footer{
+        padding-top: 17px;
+        gap: 8px;
+        font-size: 10px;
+    }
+
+    .signin-page{
+        min-height: calc(100svh - 44px);
+        padding: 26px 0 24px;
+    }
+
+    .signin-card{
+        padding: 24px 20px 21px;
+        border-radius: 17px;
+    }
+
+    .signin-heading{
+        margin-top: 19px;
+    }
+
+    .signin-heading h1{
+        font-size: 21px;
+    }
+
+    .signin-form{
+        margin-top: 18px;
+        gap: 7px;
+    }
+
+    .signin-form > input{
+        height: 43px;
+        margin-bottom: 5px;
+    }
+
+    .signin-signup{
+        margin-top: 13px;
+        gap: 7px;
+        font-size: 10px;
+    }
+
+    .signin-home{
+        margin-top: 12px;
+    }
+
+    .signin-footer{
+        bottom: -16px;
+    }
+}
+
+@media (max-width: 380px){
+    .why-main,
+    .features-main,
+    .how-main,
+    .faq-main,
+    .contact-main{
+        padding-right: 11px;
+        padding-left: 11px;
+    }
+
+    .slide{
+        padding-right: 6px;
+        padding-left: 6px;
+        gap: 3px;
+    }
+
+    .slide .content button{
+        padding-right: 4px;
+        padding-left: 4px;
+        gap: 3px;
+    }
+
+    .slide .content button i{
+        width: 22px;
+        height: 22px;
+        font-size: 13px;
+    }
+
+    .why-hero h1,
+    .features-copy h1,
+    .how-intro h1,
+    .faq-hero h1,
+    .contact-hero h1{
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 600px){
+    body{
+        font-size: 13px;
+    }
+
+    h1{
+        font-size: 24px !important;
+    }
+
+    h2{
+        font-size: 19px !important;
+    }
+
+    h3{
+        font-size: 16px !important;
+    }
+
+    h4,
+    h5,
+    h6{
+        font-size: 14px !important;
+    }
+
+    p,
+    li,
+    a,
+    label,
+    button,
+    input,
+    textarea,
+    select,
+    option,
+    td,
+    th,
+    small,
+    figcaption{
+        font-size: 12px !important;
+    }
+
+    .signin-heading h1,
+    .header h1,
+    .why-hero h1,
+    .features-copy h1,
+    .how-intro h1,
+    .faq-hero h1,
+    .contact-hero h1{
+        font-size: 24px !important;
+    }
+}
+
+@media (max-width: 380px){
+    body{
+        font-size: 12px;
+    }
+
+    h1{
+        font-size: 21px !important;
+    }
+
+    h2{
+        font-size: 17px !important;
+    }
+
+    h3{
+        font-size: 15px !important;
+    }
+
+    h4,
+    h5,
+    h6{
+        font-size: 13px !important;
+    }
+
+    p,
+    li,
+    a,
+    label,
+    button,
+    input,
+    textarea,
+    select,
+    option,
+    td,
+    th,
+    small,
+    figcaption{
+        font-size: 11px !important;
+    }
+
+    .signin-heading h1,
+    .header h1,
+    .why-hero h1,
+    .features-copy h1,
+    .how-intro h1,
+    .faq-hero h1,
+    .contact-hero h1{
+        font-size: 21px !important;
+    }
+}
+
+@media (prefers-reduced-motion: reduce){
+    *,
+    *::before,
+    *::after{
+        scroll-behavior: auto !important;
+    }
+}

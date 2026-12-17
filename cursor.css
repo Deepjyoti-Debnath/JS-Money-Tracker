@@ -1,0 +1,25 @@
+.cursor{
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #7449d1;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    transition: left 70ms linear, top 70ms linear;
+}
+
+@media (hover: none), (pointer: coarse){
+    .cursor{
+        display: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce){
+    .cursor{
+        transition: none;
+    }
+}

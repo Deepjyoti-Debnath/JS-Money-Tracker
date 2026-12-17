@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="fintrack.png" type="image/png">
+    <title>FAQs | Fintrack</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="faq.css">
+    <link rel="stylesheet" href="cursor.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="navigation.css">
+</head>
+<body>
+    <button class="menu-toggle" type="button" aria-controls="site-menu" aria-expanded="false" aria-label="Open menu">
+        <i class="ri-eye-fill menu-open-icon" aria-hidden="true"></i>
+        <i class="ri-eye-close-fill menu-close-icon" aria-hidden="true"></i>
+    </button>
+    <button class="nav-backdrop" type="button" aria-label="Close menu" aria-hidden="true" tabindex="-1"></button>
+    <div class="cursor" aria-hidden="true"></div>
+    <div class="slide" id="site-menu" aria-hidden="true">
+        <div class="logo"></div>
+        <nav class="content" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html"><button type="button"><i class="ri-home-smile-fill"></i> Home</button></a></li>
+                <li><a href="why-fintrack.html"><button type="button"><i class="ri-question-answer-fill"></i> Why Fintrack</button></a></li>
+                <li><a href="features.html"><button type="button"><i class="ri-function-line"></i> Features</button></a></li>
+                <li><a href="how-it-works.html"><button type="button"><i class="ri-slideshow-line"></i> How It Works</button></a></li>
+                <li class="active"><a href="faq.html" aria-current="page"><button type="button"><i class="ri-speak-fill"></i> FAQs</button></a></li>
+                <li><a href="contact.html"><button type="button"><i class="ri-mail-fill"></i> Contact Us</button></a></li>
+            </ul>
+        </nav>
+        <div class="signIn">
+            <a href="sign-in.html"><button type="button">Sign in <i class="ri-arrow-right-long-line"></i></button></a>
+        </div>
+    </div>
+
+    <main class="faq-main">
+        <div class="ambient-droplets" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span>
+        </div>
+        <header class="faq-header">
+            <a class="faq-back" href="index.html"><i class="ri-arrow-left-wide-line"></i> Dashboard</a>
+            <button class="faq-theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+                <i class="ri-sun-fill faq-sun" aria-hidden="true"></i>
+                <i class="ri-moon-fill faq-moon" aria-hidden="true"></i>
+            </button>
+        </header>
+
+        <section class="faq-hero">
+            <h1>Frequently asked <em>questions.</em></h1>
+            <p>Find quick answers about recording transactions, understanding your totals, and keeping your Fintrack data.</p>
+            <a href="#faq-list" class="faq-jump">Browse common questions <i class="ri-arrow-down-line"></i></a>
+        </section>
+
+        <section class="faq-content" id="faq-list" aria-label="Frequently asked questions">
+            <div class="faq-group-label"><i class="ri-wallet-3-line"></i> Using your tracker</div>
+
+            <details class="faq-item" open>
+                <summary>How do I add a transaction?<span class="faq-chevron"><i class="ri-add-line"></i></span></summary>
+                <p>Open the dashboard form, enter a description and a positive amount, then choose the transaction type, category, and date. Select <strong>Add Transaction</strong> to save it to your list.</p>
+            </details>
+
+            <details class="faq-item">
+                <summary>How is my balance calculated?<span class="faq-chevron"><i class="ri-add-line"></i></span></summary>
+                <p>Your balance is calculated as <strong>total income minus total expenses</strong>. The summary totals update when you add or delete a transaction.</p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Can I view only income or only expenses?<span class="faq-chevron"><i class="ri-add-line"></i></span></summary>
+                <p>Yes. Use the Transactions filter to show all entries, income only, or expenses only. Filtering changes the visible list; it does not change the summary calculation.</p>
+            </details>
+
+            <details class="faq-item">
+                <summary>How do I remove a transaction?<span class="faq-chevron"><i class="ri-add-line"></i></span></summary>
+                <p>Find the entry in the transaction list and select its <strong>delete</strong> button. Fintrack removes it and recalculates the totals.</p>
+            </details>
+
+            <div class="faq-group-label faq-group-secondary"><i class="ri-database-2-line"></i> Your data and preferences</div>
+
+            <details class="faq-item">
+                <summary>Where are my transactions saved?<span class="faq-chevron"><i class="ri-add-line"></i></span></summary>
+                <p>Transactions are stored in your browser’s local storage. They are available again in the same browser on the same device, but are not synced to another browser or device.</p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Will clearing browser data remove my transactions?<span class="faq-chevron"><i class="ri-add-line"></i></span></summary>
+                <p>Yes. Clearing this site’s local storage or browser data can remove saved transactions. Fintrack does not currently provide cloud backup or account-based recovery.</p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Can I switch between light and dark themes?<span class="faq-chevron"><i class="ri-add-line"></i></span></summary>
+                <p>Yes. Use the sun/moon button in the header. Your choice is saved in this browser and is used on pages that support the shared theme preference.</p>
+            </details>
+        </section>
+
+        <section class="faq-footer">
+            <div>
+                <p class="faq-eyebrow">Ready to put it into practice?</p>
+                <h2>Make your money easier to follow.</h2>
+            </div>
+            <a class="faq-cta" href="index.html">Go to dashboard <i class="ri-arrow-right-line"></i></a>
+        </section>
+    </main>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.9.1/remixicon.css" integrity="sha512-FdAV4hphiNQnSV3CopyZQ5GY8ZNiwmI0pGo8meKtmmKjtiro8TNuRB6tqanbQo+tMGRcYxYJkBT5lQTe/3oTlQ==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <script src="cursor.js"></script>
+    <script src="navigation.js"></script>
+    <script>
+        const page = document.querySelector(".faq-main");
+        const themeToggle = document.querySelector(".faq-theme-toggle");
+        const isDark = localStorage.getItem("fintrackTheme") === "dark";
+
+        page.classList.toggle("dark-theme", isDark);
+        themeToggle.setAttribute("aria-pressed", String(isDark));
+        themeToggle.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
+
+        themeToggle.addEventListener("click", function () {
+            const darkModeEnabled = page.classList.toggle("dark-theme");
+            themeToggle.setAttribute("aria-pressed", String(darkModeEnabled));
+            themeToggle.setAttribute("aria-label", darkModeEnabled ? "Switch to light mode" : "Switch to dark mode");
+            localStorage.setItem("fintrackTheme", darkModeEnabled ? "dark" : "light");
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="fintrack.png" type="image">
+    <title>Fintrack</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="cursor.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="navigation.css">
+</head>
+<body>
+    <!----- main  ------>
+    <div id="main">
+        <div class="ambient-droplets" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span>
+        </div>
+<button class="menu-toggle" type="button" aria-controls="site-menu" aria-expanded="false" aria-label="Open menu">
+    <i class="ri-eye-fill menu-open-icon" aria-hidden="true"></i>
+    <i class="ri-eye-close-fill menu-close-icon" aria-hidden="true"></i>
+</button>
+<button class="nav-backdrop" type="button" aria-label="Close menu" aria-hidden="true" tabindex="-1"></button>
+<div class="cursor"></div>
+<!-- slide  -->
+<div class="slide" id="site-menu" aria-hidden="true">
+    <div class="logo"></div>
+<!-- content  -->
+    <div class="content">
+        <ul>
+            <li class="active"><a href="index.html" aria-current="page"><button id="b1"><i class="ri-home-smile-fill"></i> Home</button></a></li>
+            <li><a href="why-fintrack.html"><button id="b2"><i class="ri-question-answer-fill"></i> Why Fintrack</button></a></li>
+            <li><a href="features.html"><button id="b3"><i class="ri-function-line"></i> Features</button></a></li>
+            <li><a href="how-it-works.html"><button id="b4"><i class="ri-slideshow-line"></i> How It Works</button></a></li>
+            <li><a href="faq.html"><button id="b5"><i class="ri-speak-fill"></i> FAQs</button></a></li>
+            <li><a href="contact.html"><button id="b6"><i class="ri-mail-fill"></i> Contact Us</button></a></li>
+        </ul>
+    </div>
+
+    <!-- sign in  -->
+    <div class="signIn">
+        <a href="sign-in.html"><button>Sign in <i class="ri-arrow-right-long-line"></i></button></a>
+        
+    </div>
+
+</div>
+
+<!-- header  -->
+        <header>
+            <div class="header">
+            <!-- <p>PERSONAL FINANCE</p> -->
+            <h1>Fin<span>track</span></h1>
+            <p>Spend smarter, live better</p>
+        </div>
+        <button class="mode-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+            <i class="ri-sun-fill sun-icon" aria-hidden="true"></i>
+            <i class="ri-moon-fill moon-icon" aria-hidden="true"></i>
+        </button>
+        </header>
+        
+<!-- mid-section  -->
+        <div class="mid-section">
+            <div class="balance">
+                <i class="ri-wallet-fill summary-icon" aria-hidden="true"></i>
+                <p>Balance</p>
+                <h2>₹0.00</h2>
+            </div>
+            <div class="total">
+                <i class="ri-arrow-up-double-line summary-icon" aria-hidden="true"></i>
+                <p>Total income</p>
+                <h2>₹0.00</h2>
+            </div>
+            <div class="expense">
+                <i class="ri-arrow-down-double-line summary-icon" aria-hidden="true"></i>
+                <p>Total expense</p>
+                <h2>₹0.00</h2>
+            </div>
+        </div>
+
+<!-- last-section  -->
+        <div class="last-section">
+            <section class="panel">
+                <h2>Add Transactions</h2>
+
+<!-- form  -->
+                <form id="form">
+
+                    <label for="description">Description</label>
+                    <input type="text" id="description" name="description" placeholder="e.g. Monthly bonus" required>
+
+                    <label for="amount">Amount (₹)</label>
+                    <input type="number" id="amount" name="amount" placeholder="Enter amount" required>
+
+                    <label for="type">Type</label>
+                    <select name="type" id="type" required>
+                        <option value="income">Income</option>
+                        <option value="expense">Expense</option>
+                    </select>
+
+                    <label for="category">Category</label>
+                    <select name="category" id="category" required>
+                        <option value="food">Food</option>
+                        <option value="travel">Travel</option>
+                        <option value="shopping">Shopping</option>
+                        <option value="bills">Bills</option>
+                        <option value="bonus">Bonus</option>
+                        <option value="bonus">Business</option>
+                        <option value="salary">Salary</option>
+                        <option value="salary">Extra</option>
+                        <option value="salary">Holiday</option>
+                        <option value="salary">Other</option>
+                    </select>
+
+                    <label for="date">Date</label>
+                    <input type="date" id="date" required>
+
+                    <!-- submit-button  -->
+                    <button type="submit" class="btn"> Add Transaction</button>
+                    <p id="message"></p>
+                </form>
+            </section>
+<!-- panel-2  -->
+            <section class="panel2">
+                <div class="history-header">
+                    <h2>Transactions</h2>
+
+                    <select name="filter" aria-label="Filter transaction" id="filterType">
+                        <option value="all">View All</option>
+                        <option value="income">Income</option>
+                        <option value="expense">Expenses</option>
+                    </select>
+                </div>
+                <div class="transaction-list">
+                    <p id="emptyMessage">No transactions yet</p>
+                </div>
+
+            </section>
+        </div>
+    </div>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.9.1/remixicon.css" integrity="sha512-FdAV4hphiNQnSV3CopyZQ5GY8ZNiwmI0pGo8meKtmmKjtiro8TNuRB6tqanbQo+tMGRcYxYJkBT5lQTe/3oTlQ==" crossorigin="anonymous" referrerpolicy="no-referrer">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.1/gsap.min.js" integrity="sha512-VMHB/Dy1/3d+djJPdMhxbplbZgbfPNHy+yWCxB1MSrwUEcNE+gnviL/DwlGsh9wwobnRTiQc6ChK2ZoJamshXA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="index.js"></script>
+    <script src="navigation.js"></script>
+</body>
+</html>

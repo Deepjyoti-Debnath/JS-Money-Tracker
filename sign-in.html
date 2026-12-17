@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="fintrack.png" type="image/png">
+    <title>Sign In | Fintrack</title>
+    <link rel="stylesheet" href="sign-in.css">
+    <link rel="stylesheet" href="cursor.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+    <div class="cursor" aria-hidden="true"></div>
+    <main class="signin-page">
+        <div class="signin-glow signin-glow-one" aria-hidden="true"></div>
+        <div class="signin-glow signin-glow-two" aria-hidden="true"></div>
+
+        <a class="signin-back" href="index.html">
+            <span aria-hidden="true">&larr;</span> Back to Fintrack
+        </a>
+
+        <section class="signin-card" aria-labelledby="signin-title">
+            <a class="signin-brand" href="index.html" aria-label="Fintrack home">
+                <img src="fintrack.png" alt="">
+                <span>Fintrack</span>
+            </a>
+
+            <div class="signin-heading">
+                <h1 id="signin-title">Sign in to your account</h1>
+            </div>
+
+            <form class="signin-form">
+                <!-- email -->
+                <label for="email">Email address</label>
+                <input id="email" name="email" type="text" autocomplete="email" placeholder="you@example.com" required>
+
+                <!-- password -->
+                <div class="signin-password-label">
+                    <label for="password">Password</label>
+                    <a href="mailto:debnathdeepjyoti08@gmail.com?subject=Fintrack%20sign-in%20help">Need help?</a>
+                </div>
+                <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+
+                <label class="signin-remember">
+                    <input type="checkbox" name="remember">
+                    <span>Remember me on this device</span>
+                </label>
+
+                <button id="sign-in" class="signin-submit" type="submit">Sign in <span aria-hidden="true">&rarr;</span></button>
+                <div class="resultMessage"></div>
+                
+            </form>
+
+
+            <a class="signin-signup" href="sign-up.html">New to Fintrack? <strong>Sign up <span aria-hidden="true">&rarr;</span></strong></a>
+            <a class="signin-home" href="index.html">Continue to the dashboard</a>
+            
+        </section>
+
+        <p class="signin-footer">Simple money tracking, with Fintrack.</p>
+    </main>
+    <script src="cursor.js"></script>
+</body>
+</html>

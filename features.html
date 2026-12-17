@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="fintrack.png" type="image/png">
+    <title>Features | Fintrack</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="features.css">
+    <link rel="stylesheet" href="cursor.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="navigation.css">
+</head>
+<body>
+    <button class="menu-toggle" type="button" aria-controls="site-menu" aria-expanded="false" aria-label="Open menu">
+        <i class="ri-eye-fill menu-open-icon" aria-hidden="true"></i>
+        <i class="ri-eye-close-fill menu-close-icon" aria-hidden="true"></i>
+    </button>
+    <button class="nav-backdrop" type="button" aria-label="Close menu" aria-hidden="true" tabindex="-1"></button>
+    <div class="cursor" aria-hidden="true"></div>
+    <div class="slide" id="site-menu" aria-hidden="true">
+        <div class="logo"></div>
+        <nav class="content" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html"><button type="button"><i class="ri-home-smile-fill"></i> Home</button></a></li>
+                <li><a href="why-fintrack.html"><button type="button"><i class="ri-question-answer-fill"></i> Why Fintrack</button></a></li>
+                <li class="active"><a href="features.html" aria-current="page"><button type="button"><i class="ri-function-line"></i> Features</button></a></li>
+                <li><a href="how-it-works.html"><button type="button"><i class="ri-slideshow-line"></i> How It Works</button></a></li>
+                <li><a href="faq.html"><button type="button"><i class="ri-speak-fill"></i> FAQs</button></a></li>
+                <li><a href="contact.html"><button type="button"><i class="ri-mail-fill"></i> Contact Us</button></a></li>
+            </ul>
+        </nav>
+        <div class="signIn">
+            <a href="sign-in.html"><button type="button">Sign in <i class="ri-arrow-right-long-line"></i></button></a>
+        </div>
+    </div>
+
+    <main class="features-main">
+        <div class="ambient-droplets" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span>
+        </div>
+        <header class="features-header">
+            <a class="features-back" href="index.html"><i class="ri-arrow-left-wide-line"></i> Dashboard</a>
+            <button class="features-theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+                <i class="ri-sun-fill features-sun" aria-hidden="true"></i>
+                <i class="ri-moon-fill features-moon" aria-hidden="true"></i>
+            </button>
+        </header>
+
+        <section class="features-hero">
+            <div class="features-copy">
+                <p class="features-eyebrow"> Your money, made clearer</p>
+                <h1>Everything you need to stay <em>in control.</em></h1>
+                <p class="features-intro">A practical set of tools to record transactions, understand your cash flow, and build more intentional everyday money habits.</p>
+                <a class="features-cta" href="index.html">Explore your dashboard <i class="ri-arrow-right-line"></i></a>
+                <div class="features-note"><i class="ri-shield-check-line"></i> Your entries stay saved in this browser</div>
+            </div>
+
+            
+        </section>
+
+        <section class="features-list" id="feature-list">
+            <div class="features-section-heading">
+                <h2>Small tools. <span>More confidence.</span></h2>
+                <p>Fintrack keeps the essentials close without adding complexity to your daily routine.</p>
+            </div>
+
+            <div class="feature-grid">
+                <article class="feature-card feature-card-primary">
+                    <div class="feature-icon purple"><i class="ri-add-circle-line"></i></div>
+                    <span class="feature-number">01</span>
+                    <h3>Quick transaction entry</h3>
+                    <p>Record a description, amount, type, category, and date in one straightforward form.</p>
+                    <div class="feature-tags"><span>Income</span><span>Expenses</span><span>Categories</span></div>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon green"><i class="ri-funds-line"></i></div>
+                    <span class="feature-number">02</span>
+                    <h3>Instant financial summary</h3>
+                    <p>See your current balance alongside total income and total expenses as your entries change.</p>
+                    <div class="feature-decoration summary-decoration"><span></span><span></span><span></span></div>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon coral"><i class="ri-list-check-3"></i></div>
+                    <span class="feature-number">03</span>
+                    <h3>Organized history</h3>
+                    <p>Review your recorded transactions in one readable list, with descriptions and dates at hand.</p>
+                    <div class="feature-decoration list-decoration"><span></span><span></span><span></span></div>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon blue"><i class="ri-filter-2-line"></i></div>
+                    <span class="feature-number">04</span>
+                    <h3>Simple income and expense filters</h3>
+                    <p>Focus your transaction list on income, expenses, or the complete history whenever you need.</p>
+                    <div class="feature-tags"><span>View all</span><span>Income</span><span>Expenses</span></div>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon amber"><i class="ri-save-3-line"></i></div>
+                    <span class="feature-number">05</span>
+                    <h3>Convenient local saving</h3>
+                    <p>Your transactions are saved in your browser, so your list is ready when you return on this device.</p>
+                    <div class="feature-local"><i class="ri-hard-drive-2-line"></i> Saved on this device</div>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon indigo"><i class="ri-contrast-2-line"></i></div>
+                    <span class="feature-number">06</span>
+                    <h3>A mode for your moment</h3>
+                    <p>Switch between light and dark themes for a comfortable view in different environments.</p>
+                    <div class="feature-theme-demo"><span><i class="ri-sun-fill"></i></span><span><i class="ri-moon-fill"></i></span></div>
+                </article>
+            </div>
+        </section>
+
+        <section class="features-bottom">
+            <div>
+                <p class="features-eyebrow"><span></span> A clearer next step</p>
+                <h2>Start with what you spend today.</h2>
+            </div>
+            <a class="features-cta" href="index.html">Go to dashboard <i class="ri-arrow-right-line"></i></a>
+        </section>
+    </main>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.9.1/remixicon.css" integrity="sha512-FdAV4hphiNQnSV3CopyZQ5GY8ZNiwmI0pGo8meKtmmKjtiro8TNuRB6tqanbQo+tMGRcYxYJkBT5lQTe/3oTlQ==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <script src="cursor.js"></script>
+    <script src="navigation.js"></script>
+    <script>
+        const page = document.querySelector(".features-main");
+        const themeToggle = document.querySelector(".features-theme-toggle");
+        const savedTheme = localStorage.getItem("fintrackTheme");
+        const isDark = savedTheme === "dark";
+
+        page.classList.toggle("dark-theme", isDark);
+        themeToggle.setAttribute("aria-pressed", String(isDark));
+        themeToggle.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
+
+        themeToggle.addEventListener("click", function () {
+            const darkModeEnabled = page.classList.toggle("dark-theme");
+            themeToggle.setAttribute("aria-pressed", String(darkModeEnabled));
+            themeToggle.setAttribute("aria-label", darkModeEnabled ? "Switch to light mode" : "Switch to dark mode");
+            localStorage.setItem("fintrackTheme", darkModeEnabled ? "dark" : "light");
+        });
+    </script>
+</body>
+</html>

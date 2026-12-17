@@ -1,0 +1,342 @@
+.how-main{
+    --how-ink: #242236;
+    --how-muted: #716f82;
+    --how-accent: #7057e8;
+    min-height: 100vh;
+    width: calc(100% - 16rem);
+    margin-left: 16rem;
+    padding: 0 clamp(24px, 7vw, 100px) 60px;
+    background: #f8f7fc;
+    color: var(--how-ink);
+    font-family: Inter, sans-serif;
+}
+
+.how-header{
+    height: 82px;
+    max-width: 1040px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.how-back{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--how-muted);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.how-back:hover{
+    color: var(--how-accent);
+}
+
+.how-theme-toggle{
+    width: 44px;
+    height: 44px;
+    border: 1px solid #e2def0;
+    border-radius: 50%;
+    background: #fff;
+    color: var(--how-accent);
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+    box-shadow: 0 6px 16px rgba(67, 52, 128, 0.10);
+    transition: background-color 220ms ease, box-shadow 220ms ease, transform 220ms ease;
+}
+
+.how-theme-toggle:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 9px 20px rgba(67, 52, 128, 0.17);
+}
+
+.how-theme-toggle:focus-visible{
+    outline: 3px solid rgba(112, 87, 232, 0.28);
+    outline-offset: 3px;
+}
+
+.how-theme-toggle i{
+    grid-area: 1 / 1;
+    font-size: 20px;
+    transition: opacity 240ms ease, transform 300ms ease;
+}
+
+.how-sun{
+    opacity: 1;
+    transform: scale(1) rotate(0);
+}
+
+.how-moon{
+    opacity: 0;
+    transform: scale(0.35) rotate(-40deg);
+}
+
+.how-intro{
+    max-width: 1040px;
+    margin: 22px auto 42px;
+    padding: 36px 0 30px;
+    border-bottom: 1px solid #e8e5f0;
+}
+
+.how-eyebrow{
+    color: var(--how-accent);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.how-intro h1{
+    margin-top: 13px;
+    font: 800 clamp(38px, 5vw, 58px)/1.08 Manrope, sans-serif;
+    letter-spacing: -2.6px;
+}
+
+.how-intro > p:last-child{
+    max-width: 680px;
+    margin-top: 14px;
+    color: var(--how-muted);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.how-steps{
+    max-width: 920px;
+    margin: 0 auto;
+}
+
+.how-step{
+    display: grid;
+    grid-template-columns: 76px minmax(0, 1fr);
+    gap: 24px;
+    padding: 0 0 38px;
+}
+
+.how-step + .how-step{
+    padding-top: 32px;
+    border-top: 1px solid #e8e5f0;
+}
+
+.how-step-marker{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.how-step-marker span{
+    width: 44px;
+    height: 44px;
+    border: 1px solid #ddd6fb;
+    border-radius: 14px;
+    background: #efebff;
+    color: #7057e8;
+    display: grid;
+    place-items: center;
+    font: 800 12px Manrope, sans-serif;
+}
+
+.how-step-marker i{
+    color: #8d7ce0;
+    font-size: 19px;
+}
+
+.how-step-label{
+    color: var(--how-accent);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.how-step-copy h2{
+    margin-top: 7px;
+    color: var(--how-ink);
+    font: 800 22px Manrope, sans-serif;
+    letter-spacing: -0.5px;
+}
+
+.how-step-copy > p:not(.how-step-label){
+    max-width: 740px;
+    margin-top: 10px;
+    color: var(--how-muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.how-detail{
+    width: fit-content;
+    max-width: 100%;
+    margin-top: 13px;
+    padding: 9px 12px;
+    border: 1px solid #e8e4f6;
+    border-radius: 9px;
+    background: #fff;
+    color: #666378;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.how-detail i{
+    flex-shrink: 0;
+    color: #7057e8;
+    font-size: 15px;
+}
+
+.how-caution{
+    border-color: #f0e2c4;
+    background: #fffaf0;
+}
+
+.how-caution i{
+    color: #ac7a25;
+}
+
+.how-end{
+    max-width: 920px;
+    margin: 10px auto 0;
+    padding: 25px 28px;
+    border: 1px solid #e4defa;
+    border-radius: 16px;
+    background: #f0edff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.how-end h2{
+    margin-top: 7px;
+    color: var(--how-ink);
+    font: 800 20px Manrope, sans-serif;
+}
+
+.how-cta{
+    min-height: 44px;
+    padding: 0 16px;
+    border-radius: 10px;
+    background: var(--how-accent);
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-shrink: 0;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.how-main.dark-theme{
+    --how-ink: #f4f2fb;
+    --how-muted: #bbb7ca;
+    background: #191923;
+}
+
+.how-main.dark-theme .how-header,
+.how-main.dark-theme .how-intro,
+.how-main.dark-theme .how-step + .how-step{
+    border-color: #3a394c;
+}
+
+.how-main.dark-theme .how-theme-toggle{
+    border-color: #48465a;
+    background: #292938;
+    color: #d1c5ff;
+}
+
+.how-main.dark-theme .how-sun{
+    opacity: 0;
+    transform: scale(0.35) rotate(40deg);
+}
+
+.how-main.dark-theme .how-moon{
+    opacity: 1;
+    transform: scale(1) rotate(0);
+}
+
+.how-main.dark-theme .how-step-marker span{
+    border-color: #4a426f;
+    background: #302b48;
+    color: #c6b8ff;
+}
+
+.how-main.dark-theme .how-detail{
+    border-color: #424155;
+    background: #252534;
+    color: #cbc7d8;
+}
+
+.how-main.dark-theme .how-caution{
+    border-color: #5a4b30;
+    background: #302a20;
+}
+
+.how-main.dark-theme .how-end{
+    border-color: #45405e;
+    background: #29263b;
+}
+
+@media (max-width: 760px){
+    .how-main{
+        width: 100%;
+        margin-left: 0;
+        padding: 0 22px 40px;
+    }
+
+    .how-intro{
+        margin-top: 10px;
+        padding-top: 22px;
+    }
+
+    .how-step{
+        grid-template-columns: 54px minmax(0, 1fr);
+        gap: 15px;
+    }
+
+    .how-step-marker span{
+        width: 40px;
+        height: 40px;
+    }
+}
+
+@media (max-width: 520px){
+    .how-header{
+        height: 68px;
+    }
+
+    .how-step{
+        grid-template-columns: 42px minmax(0, 1fr);
+        gap: 11px;
+    }
+
+    .how-step-marker span{
+        width: 36px;
+        height: 36px;
+        border-radius: 11px;
+        font-size: 10px;
+    }
+
+    .how-step-copy h2{
+        font-size: 19px;
+    }
+
+    .how-end{
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 22px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce){
+    .how-theme-toggle,
+    .how-theme-toggle i{
+        transition: none;
+    }
+}

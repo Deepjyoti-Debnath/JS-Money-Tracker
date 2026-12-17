@@ -1,0 +1,218 @@
+.menu-toggle,
+.nav-backdrop{
+    display: none;
+}
+
+@media (max-width: 600px){
+    #main > header,
+    .why-header,
+    .features-header,
+    .how-header,
+    .faq-header,
+    .contact-header{
+        padding-left: 60px;
+    }
+
+    .menu-toggle{
+        position: fixed;
+        top: 12px;
+        left: 12px;
+        z-index: 1003;
+        width: 42px;
+        height: 42px;
+        padding: 0;
+        border: 1px solid rgba(112, 87, 232, 0.22);
+        border-radius: 13px;
+        background: rgba(255, 255, 255, 0.96);
+        color: #7057e8;
+        display: grid;
+        place-items: center;
+        box-shadow: 0 8px 22px rgba(67, 52, 128, 0.16);
+        cursor: pointer;
+        backdrop-filter: blur(12px);
+    }
+
+    .menu-toggle:focus-visible{
+        outline: 3px solid rgba(112, 87, 232, 0.32);
+        outline-offset: 3px;
+    }
+
+    .menu-toggle i{
+        grid-area: 1 / 1;
+        font-size: 21px;
+        transition: opacity 180ms ease, transform 220ms ease;
+    }
+
+    .menu-close-icon{
+        opacity: 0;
+        transform: scale(0.4) rotate(-35deg);
+    }
+
+    .menu-open-icon{
+        opacity: 1;
+        transform: scale(1) rotate(0);
+    }
+
+    body.menu-open .menu-open-icon{
+        opacity: 0;
+        transform: scale(0.4) rotate(35deg);
+    }
+
+    body.menu-open .menu-close-icon{
+        opacity: 1;
+        transform: scale(1) rotate(0);
+    }
+
+    .nav-backdrop{
+        position: fixed;
+        inset: 0;
+        z-index: 1000;
+        padding: 0;
+        border: 0;
+        background: rgba(22, 20, 38, 0.44);
+        display: block;
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        cursor: pointer;
+        backdrop-filter: blur(2px);
+        transition: opacity 220ms ease, visibility 0s linear 220ms;
+    }
+
+    body.menu-open{
+        overflow: hidden;
+    }
+
+    body.menu-open .nav-backdrop{
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+        transition: opacity 220ms ease, visibility 0s;
+    }
+
+    .slide{
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 1001;
+        width: min(16rem, calc(100vw - 48px));
+        height: 100vh;
+        height: 100dvh;
+        min-height: 0;
+        padding: 16px 12px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 8px;
+        overflow-x: hidden;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        background: #7057e8;
+        box-shadow: 4px 0 24px rgba(34, 24, 75, 0.20);
+        transform: translateX(-105%);
+        visibility: hidden;
+        pointer-events: none;
+        transition: transform 300ms cubic-bezier(0.22, 0.75, 0.25, 1), visibility 0s linear 300ms;
+    }
+
+    .slide.is-open{
+        transform: translateX(0);
+        visibility: visible;
+        pointer-events: auto;
+        transition: transform 300ms cubic-bezier(0.22, 0.75, 0.25, 1), visibility 0s;
+    }
+
+    .slide .logo{
+        width: 64px;
+        height: 64px;
+        margin: 4px 0 10px;
+        flex: 0 0 auto;
+    }
+
+    .slide .content{
+        width: 100%;
+        min-width: 0;
+        flex: 0 0 auto;
+        margin: 0;
+    }
+
+    .slide .content ul{
+        width: 100%;
+        flex-direction: column;
+        gap: 5px;
+        overflow: visible;
+    }
+
+    .slide .content li,
+    .slide .content a{
+        width: 100%;
+        flex: 0 0 auto;
+    }
+
+    .slide .content button{
+        width: 100%;
+        min-height: 44px;
+        height: auto;
+        padding: 7px 9px;
+        border-radius: 12px;
+        justify-content: flex-start;
+        gap: 8px;
+        font-size: 12px;
+        text-align: left;
+    }
+
+    .slide .content button i{
+        width: 30px;
+        height: 30px;
+        border-radius: 9px;
+        font-size: 16px;
+    }
+
+    .slide .signIn{
+        position: static;
+        width: 50%;
+        margin-top: auto;
+        flex: 0 0 auto;
+    }
+
+    .slide .signIn button{
+        width: 100%;
+        min-height: 44px;
+        height: auto;
+        padding: 7px 9px;
+        font-size: 12px;
+    }
+
+    .slide .signIn button i{
+        width: 30px;
+        height: 30px;
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 380px){
+    .menu-toggle{
+        top: 10px;
+        left: 10px;
+        width: 40px;
+        height: 40px;
+    }
+
+    #main > header,
+    .why-header,
+    .features-header,
+    .how-header,
+    .faq-header,
+    .contact-header{
+        padding-left: 56px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce){
+    .menu-toggle i,
+    .slide,
+    .nav-backdrop{
+        transition: none;
+    }
+}
