@@ -35,8 +35,6 @@ slide.addEventListener("mouseleave", function(){
 
 const form = document.querySelector("#form");
 
-const descriptionInput = document.querySelector("#description");
-
 const amountInput = document.querySelector("#amount");
 
 const typeInput = document.querySelector("#type");
@@ -141,14 +139,10 @@ function renderTransactions(){
         const info = document.createElement("div");
         info.className = "transaction-info";
 
-        const description = document.createElement("p");
-        description.className = "transaction-description";
-        description.textContent = transaction.description
-
         const meta = document.createElement("p");
         meta.className = "transaction-meta";
         meta.textContent = `${transaction.category} . ${transaction.date}`;
-        info.append(description, meta);
+        info.append(meta);
 
         const right = document.createElement("div");
         right.className = "transaction-right";
@@ -190,13 +184,12 @@ filterType.addEventListener("change", function(){
 form.addEventListener("submit", function(event){
     event.preventDefault();
 
-    const description = descriptionInput.value.trim();
     const amount = Number(amountInput.value);
     const type = typeInput.value;
     const category = categoryInput.value;
     const date = dateInput.value;
 
-    if(description == "" || !Number.isFinite(amount) || amount <= 0 || date === "")
+    if(!Number.isFinite(amount) || amount <= 0 || date === "")
     {
         formMessage.textContent = "Please enter valid transaction details.";
         return;
@@ -204,7 +197,6 @@ form.addEventListener("submit", function(event){
 
     const transaction = {
         id: Date.now(),
-        description: description,
         amount: amount,
         type: type,
         category: category,
